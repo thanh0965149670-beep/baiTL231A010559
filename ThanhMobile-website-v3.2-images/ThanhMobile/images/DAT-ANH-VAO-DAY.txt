@@ -1,0 +1,55 @@
+DANH SÁCH TÊN FILE ẢNH - ThanhMobile
+Đặt ảnh vào thư mục images/ cạnh index.html, đúng tên bên dưới.
+Chấp nhận .jpg (ưu tiên), .png hoặc .webp. Không có ảnh thì web dùng ảnh mặc định.
+Gợi ý: nền trắng/trong suốt, rộng 600-800px, dưới 150KB.
+
+
+== ĐIỆN THOẠI ==
+ 1. p-ip-17-lavender.jpg   <-  iPhone 17 256GB Tím Oải Hương
+ 2. p-ip-17e-pink.jpg   <-  Apple iPhone 17e 256GB Hồng Phai
+ 3. p-ip-16-pro-max.jpg   <-  iPhone 16 Pro Max 256GB Titan Tự Nhiên
+ 4. p-ip-15-128.jpg   <-  iPhone 15 128GB Đen
+ 5. p-ss-s25-ultra.jpg   <-  Samsung Galaxy S25 Ultra 5G 256GB Xám Titan
+ 6. p-ss-s26-5g.jpg   <-  Samsung Galaxy S26 5G 12GB 256GB
+ 7. p-ss-a57-5g.jpg   <-  Samsung Galaxy A57 5G 8GB 128GB Xám Khói
+ 8. p-ss-a35-5g.jpg   <-  Samsung Galaxy A35 5G 8GB 128GB
+ 9. p-mi-14t-pro.jpg   <-  Xiaomi 14T Pro 5G 12GB 512GB
+10. p-mi-redmi-note14.jpg   <-  Xiaomi Redmi Note 14 8GB 256GB
+11. p-oppo-reno13-f.jpg   <-  OPPO Reno13 F 5G 8GB 256GB
+12. p-vivo-v40-lite.jpg   <-  Vivo V40 Lite 8GB 256GB
+
+== LAPTOP ==
+13. l-asus-tuf-f16-241w.jpg   <-  Laptop ASUS TUF Gaming F16 FX608JMI-TU241W
+14. l-asus-tuf-f16-209w.jpg   <-  Laptop ASUS TUF Gaming F16 FX608JHI-TU209W
+15. l-asus-tuf-a15-fa506ncg.jpg   <-  Laptop ASUS TUF Gaming A15 FA506NCG-HN184W
+16. l-asus-v16-k3607vj.jpg   <-  Laptop ASUS Vivobook Gaming V16 K3607VJ-RP106W
+17. l-acer-predator-triton-14.jpg   <-  Laptop Acer Predator Triton 14 AI PT14-52T-99TU
+18. l-lenovo-ideapad-slim5.jpg   <-  Laptop Lenovo IdeaPad Slim 5 14 inch OLED 16GB 512GB
+19. l-dell-inspiron-15-office.jpg   <-  Laptop Dell Inspiron 15 16GB RAM 512GB SSD
+20. l-hp-pavilion-aero-13.jpg   <-  Laptop HP Pavilion Aero 13 Siêu Nhẹ 16GB 512GB
+
+== PIN DỰ PHÒNG ==
+21. pb-baseus-enerfill-fm11.jpg   <-  Pin Dự Phòng Không Dây Baseus EnerFill FM11 Ultra-Mini 10000mAh 22.5W
+22. pb-baseus-enercore-cr11.jpg   <-  Pin sạc dự phòng Baseus Enercore CR11 10000mAh 45W kèm cáp rút gọn
+23. pb-baseus-energeek-gr11.jpg   <-  Pin sạc dự phòng Baseus EnerGeek GR11 20000mAh 145W cáp rút Type-C
+24. pb-baseus-comet-ppmd10.jpg   <-  Pin sạc dự phòng Polymer Baseus Comet 10000mAh 22.5W kèm 2 cáp
+25. pb-baseus-enerfill-fc41.jpg   <-  Sạc dự phòng Baseus EnerFill FC41 25000mAh 145W kèm 2 cáp USB-C
+26. pb-golf-g81c-20000.jpg   <-  Pin Sạc Dự Phòng Golf 20.000mAh G81-C Đen
+
+== CỦ SẠC ==
+27. ch-toocki-p33-gan-33w.jpg   <-  Củ Sạc Nhanh Toocki P33QC3K11A1CO 33W GaN USB-C + USB-A
+28. ch-baseus-gan5s-20w.jpg   <-  Củ Sạc Nhanh Baseus GaN5S Fast Charger 1C 20W PD/QC
+29. ch-baseus-gan5s-30w.jpg   <-  Củ Sạc Nhanh Baseus GaN5S 1C 30W PD/QC
+30. ch-cuktech-ad1003-120w.jpg   <-  Sạc nhanh Cuktech AD1003 GaN 120W PD3.1/PPS2.0/QC4.0
+31. ch-xo-l149-gan-30w.jpg   <-  Bộ Sạc Nhanh GaN 30W XO L149 2 Cổng USB-C và USB-A
+
+== PHỤ KIỆN ==
+32. acc-case-magsafe-clear.jpg   <-  Ốp lưng trong suốt hỗ trợ từ tính cho iPhone 17 / 16
+33. acc-tempered-glass-hd.jpg   <-  Kính cường lực chống trầy xước viền đen toàn màn hình
+34. acc-hub-usbc-6in1.jpg   <-  Bộ chuyển đổi Hub USB-C 6-in-1 cho Laptop (HDMI 4K, USB 3.0, PD)
+
+== TABLET ==
+35. tb-samsung-tabs10-plus-5g.jpg   <-  Máy tính bảng Samsung Galaxy Tab S10 Plus 5G 12GB 256GB Bạc
+36. tb-lenovo-idea-tab-pro-gen2.jpg   <-  Lenovo Idea Tab Pro Gen 2 Matte Edition WiFi 12GB 512GB
+37. tb-lenovo-tab-10-1.jpg   <-  Máy tính bảng Lenovo Tab 10.1 WiFi 4GB 64GB
+38. tb-xiaomi-redmi-pad-2-pro.jpg   <-  Máy tính bảng Xiaomi Redmi Pad 2 Pro WiFi 6GB 128GB Bạc
